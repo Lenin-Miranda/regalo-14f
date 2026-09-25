@@ -2,6 +2,20 @@
 
 Una implementación modular de un corazón animado en 3D usando Three.js con partículas y líneas que se dibujan progresivamente.
 
+## Instalación y ejecución
+
+Necesitas Node.js 22.12+ y npm para Vite 7, además de un navegador con WebGL.
+
+```bash
+git clone https://github.com/Lenin-Miranda/regalo-14f.git
+cd regalo-14f
+npm install
+npm run dev
+```
+
+Abre la URL que muestra Vite. `npm run build` genera `dist/` y
+`npm run preview` permite revisar ese build. No hay scripts de lint o pruebas.
+
 ## 📁 Estructura del Proyecto
 
 ```
@@ -170,3 +184,7 @@ const miPaleta = [0xff6b9d, 0xffa8d2, 0xd1a3ff, 0xa8d2ff];
 - Integración con controles de UI
 - Exportación como GIF/video
 - Físicas con gravedad y colisiones
+
+## Comprobar cambios
+
+Revisa los controles de teclado, el reinicio de la animación y el redimensionado de la ventana. Si no aparece el lienzo, comprueba que el navegador permita WebGL y revisa su consola. El proyecto no necesita API, base de datos ni variables de entorno.
